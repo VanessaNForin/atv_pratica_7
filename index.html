@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Aurora Natural</title>
+</head>
+<body>
+    <header>
+        <nav class="nav-container">
+            <h1>Aurora Natural</h1>
+            <ul>
+                <a href="#">Home</a>
+                <a href="#">Produtos</a>
+                <a href="#">Contato</a>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="acoes">
+            <span>FILTROS</span>
+            <button id="btn-desconto">Aplicar 10% de Desconto</button>
+            <button id="btn-filtrar">Mostra Apenas Disponíveis</button>
+            <button id="btn-mostrar-todos">Mostrar Todos</button>
+        </div>
+
+        <section id="product-grid" class="product-grid"></section>
+    </main>
+
+    <footer>
+        <p>Valor total dos itens em estoque: <strong id="valor-total-estoque"></strong></p>
+        <div class="log-loops"></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
